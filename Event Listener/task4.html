@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+         <input type="text" id="name" placeholder="Enter name">
+
+        <input type="email" id="email" placeholder="Enter email">
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+<script>
+        const form = document.querySelector("#form")
+        const nameInput = document.querySelector("#name")
+        const emailInput = document.querySelector("#email")
+        const passwordInput = document.querySelector("#password")
+    
+        form.addEventListener("submit", function (e) {
+    
+            e.preventDefault()
+    
+            const name = nameInput.value
+            const email = emailInput.value
+            const password = passwordInput.value
+    
+            console.log("Name:", name)
+            console.log("Email:", email)
+            console.log("Password:", password)
+
+            const length=password.length>=8 && password.length<=10;
+            const upper=/[A-Z]/.test(password);
+            if(!length && !upper){
+                alert("Password must be of 8 to 10 characters long and must contain at least one uppercase letter");
+            }
+           
+    
+        })
+</script>
+</html>

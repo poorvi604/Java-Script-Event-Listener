@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">
+        Count 0
+    </p>
+    <button id="Submit">
+        Submit
+    </button>
+</body>
+<script>
+    const counter=document.getElementById("para")
+    console.log(counter)
+    const btn=document.getElementById("Submit")
+    console.log(btn)
+    let count=0
+    btn.addEventListener('click', function(){
+        count++
+        counter.innerText="Count " + count
+        console.log("Button clicked")
+    })
+</script>
+</html>
